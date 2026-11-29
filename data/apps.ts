@@ -36,6 +36,18 @@ export const apps: AppItem[] = [
     favorite: true,
   },
   {
+    id: 'personal-file-compressor',
+    name: 'Privy - File Compressor',
+    shortName: 'File Compressor',
+    description: 'Kompres file pribadi untuk penyimpanan yang lebih efisien dan aman.',
+    url: 'https://mycompressor.vercel.app/',
+    platform: 'Vercel',
+    category: 'Productivity',
+    icon: 'photo',
+    accent: '#FF2D55',
+    favorite: true,
+  },
+  {
     id: 'invoice-system',
     name: 'Invoice System',
     shortName: 'Invoice',
@@ -45,7 +57,7 @@ export const apps: AppItem[] = [
     category: 'Productivity',
     icon: 'receipt',
     accent: '#007AFF',
-    favorite: true,
+    favorite: false,
   },
   {
     id: 'data-portfolio',
